@@ -20,6 +20,14 @@ This edition expands the original 500-repository collection with 127 additional 
 
 The machine-readable resource index is available in [resources.csv](resources.csv).
 
+## Practical guides
+
+- [12-week learning roadmap](ROADMAP.md) — a step-by-step progression and weekly milestones.
+- [Portfolio project briefs](PROJECTS.md) — original build ideas with acceptance checks.
+- [Data dictionary](DATA_DICTIONARY.md) — understand the machine-readable index.
+- [Maintenance guide](MAINTENANCE.md) — how entries are selected and kept current.
+- [Changelog](CHANGELOG.md) — trace meaningful collection updates.
+
 ## Contents
 
 - [Python & Software Foundations](#python--software-foundations) (48)
