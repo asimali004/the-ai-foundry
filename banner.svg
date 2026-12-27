@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="720" viewBox="0 0 2160 720">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#09141e"/><stop offset="1" stop-color="#102836"/></linearGradient>
+ <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#ffcf85"/><stop offset=".5" stop-color="#f47745"/><stop offset="1" stop-color="#b84d4d"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#b8fae8"/><stop offset="1" stop-color="#3ecdc7"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fc8551" stop-opacity=".31"/><stop offset="1" stop-color="#fc8551" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M54 0H0V54" fill="none" stroke="#a5c9cc" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="2160" height="720" rx="26" fill="url(#bg)"/><rect width="2160" height="720" rx="26" fill="url(#grid)"/><ellipse cx="1635" cy="358" rx="660" ry="350" fill="url(#glow)"/>
+<path d="M0 689H2160" stroke="#f78a55" stroke-width="3" opacity=".7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="122" y="108" font-size="24" fill="#8fe7d0" font-weight="700" letter-spacing="7">OPEN KNOWLEDGE / PRACTICAL ENGINEERING</text>
+ <text x="110" y="276" font-size="100" fill="#eff6f6" font-weight="800" letter-spacing="-3">THE AI</text>
+ <text x="105" y="432" font-size="148" fill="url(#metal)" font-weight="900" letter-spacing="-6">FOUNDRY</text>
+ <path d="M122 470H995" stroke="#8fe7d0" opacity=".55" stroke-width="3"/>
+ <text x="122" y="532" font-size="35" fill="#e5eeee" font-weight="600">From the first line of code to production AI.</text>
+ <text x="122" y="598" font-size="24" fill="#9fb4bd" letter-spacing="2">LEARN  /  BUILD  /  EVALUATE  /  DEPLOY</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M1250 160H1365L1450 245V322M1190 310H1310L1395 395H1460M1220 560H1355L1420 495H1505M1710 125L1770 65H1905M1820 254H1960L2030 184M1870 407H2008L2050 449M1750 570L1850 650H2000" stroke="#41d9c7" stroke-opacity=".65" stroke-width="5"/>
+ <path d="M1520 185 1685 108 1851 185 1851 408 1685 495 1520 408Z" stroke="#ffb070" stroke-width="3" opacity=".6"/>
+ <path d="M1478 220 1644 143 1810 220 1810 440 1644 527 1478 440Z" fill="#142b39" stroke="#ffab74" stroke-width="8"/>
+ <path d="M1508 235 1644 174 1780 235 1780 416 1644 487 1508 416Z" fill="#0c1b27" stroke="#526d71" stroke-width="3"/>
+ <path d="m1540 302 104-49 104 49-104 51Z" fill="url(#metal)" stroke="#ffc995" stroke-width="3"/>
+ <path d="M1540 302v70l104 55v-74Z" fill="#a54b38" stroke="#fcaa77" stroke-width="3"/>
+ <path d="M1748 302v70l-104 55v-74Z" fill="#e87546" stroke="#ffc995" stroke-width="3"/>
+ <path d="M1644 253v-61M1540 337h-38M1748 337h52M1644 427v52" stroke="#ffd2a0" stroke-width="7"/>
+ <path d="M1625 285 1644 275 1663 285 1663 306 1644 317 1625 307Z" fill="#0d2632" stroke="#fed6af" stroke-width="3"/>
+</g>
+<g fill="#8fe7d0" stroke="#12343b" stroke-width="6"><circle cx="1250" cy="160" r="12"/><circle cx="1190" cy="310" r="12"/><circle cx="1220" cy="560" r="12"/><circle cx="1905" cy="65" r="12"/><circle cx="2030" cy="184" r="12"/><circle cx="2050" cy="449" r="12"/><circle cx="2000" cy="650" r="12"/></g>
+<g fill="#ffd09c"><circle cx="1480" cy="135" r="5"/><circle cx="1889" cy="545" r="7"/><circle cx="1430" cy="586" r="6"/><circle cx="1947" cy="303" r="5"/></g>
+</svg>

@@ -16,7 +16,11 @@ The source of truth is [resources.csv](resources.csv). Each row represents one d
 | verified_utc_date | UTC calendar date on which the metadata was verified |
 | verification_method | Public GitHub repository metadata or repository search used to verify this entry |
 | last_push_utc | Last-push timestamp returned by the metadata, where available |
-| stars_at_check | Star count returned at the verification snapshot, where available |
+| stars_at_check | Public GitHub star count at the metadata snapshot |
+| forks_at_check | Public GitHub fork count at the metadata snapshot |
+| primary_language | GitHub-reported primary language, if supplied |
+| license_spdx | GitHub-reported license identifier, if detected; NOASSERTION is not a license |
+| metadata_checked_utc | UTC date of the star/fork and additional metadata snapshot |
 
 ### Missing values and limitations
 

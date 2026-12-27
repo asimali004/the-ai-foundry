@@ -1,4 +1,4 @@
-# Contributing to NeuralForge Atlas
+# Contributing to The AI Foundry
 
 Thanks for helping learners discover genuinely useful AI engineering resources.
 
@@ -15,8 +15,8 @@ Open an issue if you want to suggest a resource, correct an existing entry, or r
 
 1. Fork the repository and create a branch for the proposed change.
 2. Check both the canonical URL and repository ID in resources.csv to avoid duplicate entries.
-3. Add the resource in its README category and matching CSV row with the existing column headers. Keep ordering and numbering synchronized and update the displayed counts.
-4. Include the verification date (UTC) and method. Leave optional star and last-push fields blank if not independently checked.
+3. Add the resource in the appropriate category in resources.csv, renumber if necessary, then run python3 build_readme.py to regenerate the README.
+4. Include the verification date (UTC) and method. Leave optional stars, forks, last-push, language and license fields blank when not independently checked.
 5. Run python3 validate.py from the repository root. It compares the README and CSV, checks unique canonical URLs and IDs, and verifies category consistency.
 6. Open a pull request explaining the resource and why it belongs in the learning path.
 

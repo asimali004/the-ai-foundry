@@ -1,4 +1,4 @@
-# NeuralForge Atlas: a 12-week learning path
+# The AI Foundry: a 12-week learning path
 
 This is a suggested sequence, not a certification requirement. Work at your own pace. Use the [resource index](README.md) to choose one primary resource and one project per week. Aim for 6–10 hours weekly; spending money is not a prerequisite.
 
